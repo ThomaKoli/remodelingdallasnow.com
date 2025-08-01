@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Fernando General Remodeling</title>
+    <meta name="description"
+        content="Contact Fernando General Remodeling for a free estimate on your Dallas home remodeling project. Let's build something great together.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- Custom styles for contact page -->
+    <style>
+        .page-header {
+            background: linear-gradient(rgba(10, 35, 66, 0.8), rgba(10, 35, 66, 0.8)), url('https://placehold.co/1920x400/555/FFF/png?text=Contact+Us') no-repeat center center/cover;
+            padding: 80px 0;
+            color: #fff;
+            text-align: center;
+        }
+
+        .page-header h1 {
+            color: #fff;
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 50px;
+            align-items: flex-start;
+        }
+
+        .contact-info p {
+            font-size: 1.1rem;
+        }
+
+        .contact-form {
+            background: #f9f9f9;
+            padding: 40px;
+            border-radius: 8px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-family: inherit;
+            font-size: 1rem;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+
+        @media (max-width: 992px) {
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="main-header">
+        <!-- Paste the same <header> content from index.html here for consistency -->
+        <div class="container">
+            <a href="index.html" class="logo">Fernando General Remodeling</a>
+            <div class="header-contact">
+                <span>Call for Your Free Estimate</span>
+                <a href="tel:214-289-6734">(214) 289-6734</a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="testimonials.html">Testimonials</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Let's Build Something Great Together</h1>
+            </div>
+        </section>
+
+        <section class="contact-page-content section-padding">
+            <div class="container contact-container">
+                <div class="contact-info">
+                    <h2>Contact Information</h2>
+                    <p>We're ready to listen to your ideas and help you plan your next project. Reach out to us today!
+                    </p>
+                    <p>
+                        <i class="fas fa-phone"></i> <strong>Phone:</strong><br>
+                        <a href="tel:214-289-6734">(214) 289-6734</a>
+                    </p>
+                    <p>
+                        <i class="fas fa-envelope"></i> <strong>Email:</strong><br>
+                        <a href="mailto:fernando@example.com">fernando@example.com</a>
+                    </p>
+                    <p>
+                        <i class="fas fa-map-marker-alt"></i> <strong>Service Area:</strong><br>
+                        Proudly Serving Dallas, TX and the surrounding DFW Metroplex.
+                    </p>
+                </div>
+                <div class="contact-form">
+                    <h2>Send Us a Message</h2>
+                    <p>Thank you for your interest! We will respond to your inquiry within one business day.</p>
+                    <!-- 
+                        ACTION REQUIRED: 
+                        1. Go to https://formspree.io/ and create a new form.
+                        2. Replace the URL below with your unique Formspree URL.
+                    -->
+                    <form action="https://formspree.io/f/YOUR_UNIQUE_ID" method="POST">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="project-type">Project Type</label>
+                            <select id="project-type" name="project-type">
+                                <option value="Kitchen Remodeling">Kitchen Remodeling</option>
+                                <option value="Bathroom Remodeling">Bathroom Remodeling</option>
+                                <option value="Outdoor Living">Outdoor Living (Pergolas, Fences)</option>
+                                <option value="General Remodeling">General Remodeling</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Tell us about your project</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+                        <button type="submit" class="cta-button">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <!-- Paste the same <footer> content from index.html here for consistency -->
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Fernando General Remodeling</h3>
+                    <p>Dallas Home Remodeling, Done Right.</p>
+                    <p>Serving the greater Dallas/DFW area.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-phone"></i> <a href="tel:214-289-6734">(214) 289-6734</a></p>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:fernando@example.com">fernando@example.com</a>
+                    </p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Houzz"><i class="fab fa-houzz"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Fernando General Remodeling. All Rights Reserved. | <a href="privacy.html">Privacy Policy</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
